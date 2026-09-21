@@ -73,7 +73,6 @@ O sistema utiliza um banco de dados relacional para gerenciar a logística de ev
 - `estoque`: Contém a quantidade disponível de cada ingrediente.
 - `compra`: Registra os pedidos de compra de ingredientes que estão em falta no estoque para um evento específico, contendo a data, o valor total e o status da compra (pendente ou concluída).
 - `orcamento_evento`: Registra o orçamento a ser pago pelo contratante, consolidando os valores gastos para a realização do evento.
-- `convite`: Registra o token gerado pelo dono ao cadastrar um novo funcionário, utilizado por ele para ativar o próprio acesso ao sistema. Contém o prazo de validade, se já foi utilizado e o grupo de acesso definido para aquele funcionário.
 
 
 **4.2. Relacionamentos e Tabelas Associativas**
@@ -93,7 +92,7 @@ Para resolver as relações de Muitos-para-Muitos (N:N), foram implementadas as 
 **4.3. Diagrama de Entidade-Relacionamento (DER)**
 
 
-![Diagrama de Entidade-Relacionamento](img/mod_24.08.png)
+![Diagrama de Entidade-Relacionamento](img/mod_21.09.png)
 
 
 -- -- 
