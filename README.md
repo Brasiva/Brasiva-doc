@@ -22,8 +22,8 @@ https://brasiva-frontend.class.fabricadesoftware.ifc.edu.br)
 -   
 
 Usuário e Senha para acessar o site:
-User: professores@gmail.com
-Senha: prof123
+- User: professores@gmail.com
+- Senha: prof123
 
 # 2. Situação Problema
 
