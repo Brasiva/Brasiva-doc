@@ -17,7 +17,13 @@ Links do projeto:
 -   Backend: [Repositório](https://github.com/Brasiva/Brasiva-backend) e [Publicação](https://brasiva-backend.class.fabricadesoftware.ifc.edu.br)
 -   Frontend: [Repositório](https://github.com/Brasiva/Brasiva-frontend) e [Publicação](
 https://brasiva-frontend.class.fabricadesoftware.ifc.edu.br)
+-   Site: [Repositório](https://github.com/Brasiva/Brasiva-site) e [Publicação](https://brasiva-site.class.fabricadesoftware.ifc.edu.br/)
 -   Figma: [Prototipagem](https://www.figma.com/design/qDL398j6HN2rQr3T4lHD43/Brasiva?node-id=0-1&p=f&t=zCjmyDQzF7JhRsoS-0)
+-   
+
+Usuário e Senha para acessar o site:
+User: professores@gmail.com
+Senha: prof123
 
 # 2. Situação Problema
 
