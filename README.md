@@ -21,7 +21,7 @@ https://brasiva-frontend.class.fabricadesoftware.ifc.edu.br)
 -   Figma: [Prototipagem](https://www.figma.com/design/qDL398j6HN2rQr3T4lHD43/Brasiva?node-id=0-1&p=f&t=zCjmyDQzF7JhRsoS-0)
 
 
-Usuário e Senha para acessar [administrativo](https://brasiva-frontend.class.fabricadesoftware.ifc.edu.br):
+Usuário e Senha para acessar o [administrativo](https://brasiva-frontend.class.fabricadesoftware.ifc.edu.br):
 - User: a@a.com
 - Senha: teste.123
 
